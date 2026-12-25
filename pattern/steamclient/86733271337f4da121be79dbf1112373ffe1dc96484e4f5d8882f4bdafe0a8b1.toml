@@ -44,9 +44,9 @@ name = "GetOrAddAppData"
 
 [0x02DF23BC]
 name = "GetPipeClient"
-rva = "0x983410"
+rva = "0x9836F0"
 sig = "85 D2 74 ?? 44 0F B7 CA 44 3B 49 60"
-   # sig unique-hit 0x9836F0 mid/not-in pdata; kept old rva 0x983410
+   # FIXED: rva 0x9836F0 (sig hit, function not in .pdata coverage)
 
 [0xC3E20E29]
 name = "IPCProcessMessage"
@@ -107,9 +107,9 @@ name = "GetAppByID"
 
 [0xA185DB47]
 name = "GetAppIDForCurrentPipe"
-rva = "0xA77C80"
+rva = "0xA77F60"
 sig = "8B 81 98 11 00 00 83 F8 FF 74 ?? 44 8B 89 D8 00 00 00"
-   # sig unique-hit 0xA77F60 mid/not-in pdata; kept old rva 0xA77C80
+   # FIXED: rva 0xA77F60 (sig hit, function not in .pdata coverage)
 
 [0xC7D5CACF]
 name = "MarkAppChange"
