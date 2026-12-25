@@ -1,23 +1,29 @@
+[0xE22F74B4]
 name = "BuildCompleteAppOverviewChange"
 rva = "0x6EB6E0"
 sig = "4C 89 44 24 18 48 89 54 24 10 55 53 56 57 41 54 41 55 41 56 41 57 48 8D 6C 24 E1"
 
+[0x221F0661]
 name = "CSteamUIAppControllerRunFrame"
 rva = "0x7030A0"
 sig = "48 8B C4 41 57 48 83 EC 60 48 89 58 10 4C 8B F9 48 89 68 18 48 89 70 F0"
 
+[0xB030A061]
 name = "FillInAppOverview"
 rva = "0x6F2570"
 sig = "48 89 54 24 10 48 89 4C 24 08 55 53 56 57 41 54 41 55 41 56 41 57 48 8D 6C 24 E1 48 81 EC B8 00 00 00"
 
+[0x153479F0]
 name = "RepeatedFieldUint32_Add"
 rva = "0x7E7F50"
 sig = "48 89 74 24 10 48 89 7C 24 18 41 56 48 83 EC 20 8B 31 48 8B F9 8B 49 04"
 
 # ARM_CAPTURE_U: resolved from ui_hModule (steamui.dll), assert-string xref located.   # sig multi-hit 2; kept old rva 0x7E7F50
 
+[0x3FC68546]
 name = "GetAppByID"
 rva = "0x6F5414"
 
+[0xC7D5CACF]
 name = "MarkAppChange"
 rva = "0x788DEF"
