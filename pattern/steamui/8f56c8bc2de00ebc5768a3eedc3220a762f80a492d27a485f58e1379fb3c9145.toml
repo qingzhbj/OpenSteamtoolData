@@ -1,0 +1,26 @@
+[0x3fc68546]
+name = "GetAppByID"
+rva = "0x6F4E84"
+sig = "48 89 7C 24 38 8B FA 4C 89 74 24 30 4C 8B F1 44 8B 08 45 85"
+
+[0x221f0661]
+name = "CSteamUIAppControllerRunFrame"
+rva = "0x7030C4"
+sig = "0F 29 70 C8 0F 29 78 B8 FF 15 EE 26 73 00 0F 57 F6 45 33 E4"
+
+[0xc7d5cacf]
+name = "MarkAppChange"
+rva = "0x7888C2"
+sig = "48 89 5C 24 70 48 89 74 24 60 83 FF 07 0F 84 A4 00 00 00 E8"
+
+[0xe22f74b4]
+name = "BuildCompleteAppOverviewChange"
+# no reliable sig in current DLL (Steam changed/relocated; hook disabled)
+
+[0xb030a061]
+name = "FillInAppOverview"
+# no reliable sig in current DLL (Steam changed/relocated; hook disabled)
+
+[0x153479f0]
+name = "RepeatedFieldUint32_Add"
+# no reliable sig in current DLL (Steam changed/relocated; hook disabled)
